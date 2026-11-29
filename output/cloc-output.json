@@ -1,31 +1,56 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 2.43101906776428,
-  "n_files"            : 3643,
-  "n_lines"            : 787846,
-  "files_per_second"   : 1498.5485092679,
-  "lines_per_second"   : 324080.55142264},
+  "elapsed_seconds"    : 36.6466789245605,
+  "n_files"            : 13193,
+  "n_lines"            : 4306957,
+  "files_per_second"   : 360.005337104587,
+  "lines_per_second"   : 117526.529726367},
+"Java" :{
+  "nFiles": 2795,
+  "blank": 172513,
+  "comment": 59986,
+  "code": 1546140},
+"C++" :{
+  "nFiles": 2143,
+  "blank": 88797,
+  "comment": 81218,
+  "code": 545034},
 "JavaScript" :{
-  "nFiles": 2249,
-  "blank": 53234,
-  "comment": 60047,
-  "code": 409134},
+  "nFiles": 2346,
+  "blank": 53995,
+  "comment": 61110,
+  "code": 448412},
+"C" :{
+  "nFiles": 294,
+  "blank": 31584,
+  "comment": 101509,
+  "code": 292398},
+"C/C++ Header" :{
+  "nFiles": 2608,
+  "blank": 60790,
+  "comment": 116488,
+  "code": 257441},
 "TypeScript" :{
   "nFiles": 849,
   "blank": 11201,
   "comment": 13072,
   "code": 92297},
 "YAML" :{
-  "nFiles": 43,
-  "blank": 1385,
-  "comment": 177,
-  "code": 77985},
-"C/C++ Header" :{
-  "nFiles": 20,
-  "blank": 3272,
-  "comment": 4196,
-  "code": 17841},
+  "nFiles": 45,
+  "blank": 1412,
+  "comment": 234,
+  "code": 78283},
+"Kotlin" :{
+  "nFiles": 717,
+  "blank": 11749,
+  "comment": 2289,
+  "code": 74613},
+"XML" :{
+  "nFiles": 795,
+  "blank": 1162,
+  "comment": 809,
+  "code": 38575},
 "LESS" :{
   "nFiles": 18,
   "blank": 552,
@@ -36,6 +61,11 @@
   "blank": 1766,
   "comment": 2160,
   "code": 5504},
+"Bourne Shell" :{
+  "nFiles": 68,
+  "blank": 568,
+  "comment": 656,
+  "code": 3418},
 "JSX" :{
   "nFiles": 25,
   "blank": 268,
@@ -51,41 +81,86 @@
   "blank": 650,
   "comment": 234,
   "code": 2809},
+"Protocol Buffers" :{
+  "nFiles": 20,
+  "blank": 424,
+  "comment": 1137,
+  "code": 2487},
 "Jupyter Notebook" :{
   "nFiles": 5,
   "blank": 0,
   "comment": 4663,
   "code": 2365},
-"C++" :{
-  "nFiles": 21,
-  "blank": 286,
-  "comment": 111,
-  "code": 1645},
-"XML" :{
-  "nFiles": 30,
-  "blank": 70,
-  "comment": 105,
-  "code": 1134},
 "Text" :{
-  "nFiles": 45,
-  "blank": 140,
+  "nFiles": 56,
+  "blank": 234,
   "comment": 0,
-  "code": 924},
+  "code": 2110},
+"CMake" :{
+  "nFiles": 4,
+  "blank": 66,
+  "comment": 99,
+  "code": 2068},
+"GLSL" :{
+  "nFiles": 28,
+  "blank": 221,
+  "comment": 72,
+  "code": 1692},
+"SWIG" :{
+  "nFiles": 2,
+  "blank": 267,
+  "comment": 49,
+  "code": 1306},
+"Gradle" :{
+  "nFiles": 9,
+  "blank": 210,
+  "comment": 53,
+  "code": 1158},
+"Objective-C++" :{
+  "nFiles": 12,
+  "blank": 277,
+  "comment": 242,
+  "code": 1050},
 "HTML" :{
   "nFiles": 1,
   "blank": 166,
   "comment": 60,
   "code": 887},
+"diff" :{
+  "nFiles": 3,
+  "blank": 30,
+  "comment": 230,
+  "code": 850},
 "XAML" :{
   "nFiles": 10,
   "blank": 61,
   "comment": 29,
   "code": 683},
-"Bourne Shell" :{
-  "nFiles": 19,
-  "blank": 105,
-  "comment": 38,
-  "code": 523},
+"Assembly" :{
+  "nFiles": 7,
+  "blank": 204,
+  "comment": 426,
+  "code": 637},
+"make" :{
+  "nFiles": 8,
+  "blank": 117,
+  "comment": 108,
+  "code": 588},
+"Rust" :{
+  "nFiles": 2,
+  "blank": 31,
+  "comment": 16,
+  "code": 583},
+"Python" :{
+  "nFiles": 4,
+  "blank": 4,
+  "comment": 108,
+  "code": 435},
+"MATLAB" :{
+  "nFiles": 3,
+  "blank": 78,
+  "comment": 61,
+  "code": 316},
 "DOS Batch" :{
   "nFiles": 18,
   "blank": 50,
@@ -101,31 +176,36 @@
   "blank": 6,
   "comment": 6,
   "code": 187},
+"Dockerfile" :{
+  "nFiles": 8,
+  "blank": 79,
+  "comment": 16,
+  "code": 180},
 "MSBuild script" :{
   "nFiles": 11,
   "blank": 51,
   "comment": 17,
   "code": 171},
-"make" :{
-  "nFiles": 3,
-  "blank": 47,
-  "comment": 24,
-  "code": 155},
 "INI" :{
   "nFiles": 8,
   "blank": 14,
   "comment": 0,
   "code": 143},
-"Dockerfile" :{
-  "nFiles": 7,
-  "blank": 71,
-  "comment": 16,
-  "code": 133},
+"Bourne Again Shell" :{
+  "nFiles": 1,
+  "blank": 20,
+  "comment": 21,
+  "code": 123},
 "Markdown" :{
   "nFiles": 2,
   "blank": 42,
   "comment": 0,
   "code": 104},
+"ProGuard" :{
+  "nFiles": 2,
+  "blank": 12,
+  "comment": 19,
+  "code": 64},
 "AppleScript" :{
   "nFiles": 1,
   "blank": 11,
@@ -136,11 +216,21 @@
   "blank": 20,
   "comment": 46,
   "code": 55},
+"TOML" :{
+  "nFiles": 3,
+  "blank": 12,
+  "comment": 0,
+  "code": 49},
 "Tcl/Tk" :{
   "nFiles": 1,
   "blank": 3,
   "comment": 3,
   "code": 49},
+"Maven" :{
+  "nFiles": 1,
+  "blank": 0,
+  "comment": 0,
+  "code": 46},
 "Nix" :{
   "nFiles": 1,
   "blank": 0,
@@ -151,18 +241,33 @@
   "blank": 3,
   "comment": 48,
   "code": 30},
-"Java" :{
+"Properties" :{
   "nFiles": 2,
-  "blank": 4,
-  "comment": 3,
-  "code": 30},
-"TOML" :{
+  "blank": 0,
+  "comment": 16,
+  "code": 26},
+"Objective-C" :{
   "nFiles": 1,
-  "blank": 8,
+  "blank": 2,
+  "comment": 9,
+  "code": 11},
+"Windows Resource File" :{
+  "nFiles": 1,
+  "blank": 6,
+  "comment": 14,
+  "code": 8},
+"Perl" :{
+  "nFiles": 1,
+  "blank": 1,
   "comment": 0,
-  "code": 17},
+  "code": 6},
+"Ruby" :{
+  "nFiles": 1,
+  "blank": 1,
+  "comment": 0,
+  "code": 3},
 "SUM": {
-  "blank": 73965,
-  "comment": 85587,
-  "code": 628294,
-  "nFiles": 3643} }
+  "blank": 440209,
+  "comment": 447865,
+  "code": 3418883,
+  "nFiles": 13193} }
