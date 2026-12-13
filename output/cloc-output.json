@@ -1,16 +1,16 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 23.1829841136932,
+  "elapsed_seconds"    : 37.5085809230804,
   "n_files"            : 9583,
-  "n_lines"            : 3249922,
-  "files_per_second"   : 413.363523565532,
-  "lines_per_second"   : 140185.663073478},
+  "n_lines"            : 3249951,
+  "files_per_second"   : 255.488204676472,
+  "lines_per_second"   : 86645.5333691439},
 "Java" :{
   "nFiles": 3012,
-  "blank": 178794,
-  "comment": 68230,
-  "code": 1603606},
+  "blank": 178796,
+  "comment": 68236,
+  "code": 1603627},
 "JavaScript" :{
   "nFiles": 2382,
   "blank": 54547,
@@ -252,7 +252,7 @@
   "comment": 0,
   "code": 3},
 "SUM": {
-  "blank": 317966,
-  "comment": 235172,
-  "code": 2696784,
+  "blank": 317968,
+  "comment": 235178,
+  "code": 2696805,
   "nFiles": 9583} }
